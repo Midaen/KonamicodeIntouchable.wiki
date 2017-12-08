@@ -16,3 +16,10 @@ Etapes de conception :
 #5 Réalisation du SiteWeb à l'aide d'une maquette venue de FreeWebSiteTemplates.
 #6 Modification du SiteWeb pour l'accorder au thème.
 #7 Réalisation du message de victoire !
+
+Pour gagner:
+#1 Réaliser le KonamiCode  
+#2 Taper "ls"
+#3 Taper "more Answer"
+#4 Taper "Nuit2info2017
+#5 Bien joué !! :)
