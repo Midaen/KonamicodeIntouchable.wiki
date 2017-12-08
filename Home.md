@@ -19,7 +19,7 @@ Etapes de conception :
 
 Pour gagner:
 #1 Réaliser le KonamiCode  
-#2 Taper "ls"
-#3 Taper "more Answer"
-#4 Taper "Nuit2info2017
-#5 Bien joué !! :)
+#2 Taper "ls"  
+#3 Taper "more Answer"  
+#4 Taper "Nuit2info2017  
+#5 Bien joué !! :)  
